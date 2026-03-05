@@ -1,5 +1,10 @@
 import 'package:flutter/material.dart';
-
+//import 'package:flutter/foundation.dart'; // For ChangeNotifier
+//import 'package:provider/provider.dart';
+// ignore: unused_import
+import 'viewmodels/student_viewmodel.dart';
+// ignore: unused_import
+import 'views/student_view.dart';
 void main() {
   runApp(const MyApp());
 }
